@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Cercle Privé – Accueil</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+      background:
+        radial-gradient(ellipse at center, #382438 0%, #171019 65%, #09070a 100%);
+      color: #ead9b5;
+      font-family: Georgia, serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      padding: 45px 30px;
+      text-align: center;
+      border: 1px solid #aa8954;
+      background: rgba(15, 10, 17, 0.88);
+      box-shadow: 0 0 45px #0009;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      color: #d7b779;
+      font-size: clamp(32px, 7vw, 46px);
+      font-weight: normal;
+      letter-spacing: 3px;
+    }
+
+    .subtitle {
+      margin-bottom: 38px;
+      color: #b9a58b;
+      font-size: 13px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .links a {
+      display: block;
+      padding: 18px 15px;
+      border: 1px solid #98764a;
+      color: #e8d4ad;
+      background: linear-gradient(135deg, #39263b, #211522);
+      text-decoration: none;
+      font-size: 19px;
+      transition: 0.2s ease;
+    }
+
+    .links a:hover {
+      background: linear-gradient(135deg, #b18c57, #80603b);
+      color: #160f15;
+      transform: translateY(-2px);
+    }
+
+    .footer {
+      margin-top: 35px;
+      color: #796a75;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <h1>Le Cercle Privé</h1>
+    <div class="subtitle">Choisissez votre expérience</div>
+
+    <nav class="links">
+      <a href="alea_gage.html">Jeu aléatoire</a>
+
+      <a href="index_scenario_jeu.html">Mode scénarios</a>
+
+      <a href="https://poliogyzmo.github.io/cercle-prive/">
+        Le Cercle Privé – Jeu de plateau
+      </a>
+    </nav>
+
+    <div class="footer">ENTREZ DANS LE CERCLE</div>
+  </main>
+</body>
+</html>
